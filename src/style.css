@@ -392,3 +392,426 @@ body .bouton-inscription {
     cursor: pointer;
     transition: background-color 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
 }
+
+body button:hover,
+body input[type="submit"]:hover,
+body input[type="button"]:hover,
+body .bouton-inscription:hover {
+    border-color: var(--cuivre-clair);
+    background: var(--cuivre-clair);
+    color: #1b2019;
+    box-shadow: 0 6px 20px rgb(204 166 107 / 12%);
+}
+
+body button:active,
+body input[type="submit"]:active {
+    background: #b58e55;
+    box-shadow: none;
+}
+
+body button:disabled,
+body input[type="submit"]:disabled {
+    border-color: var(--ligne);
+    background: var(--surface-haute);
+    color: var(--texte-discret);
+    box-shadow: none;
+    cursor: not-allowed;
+}
+
+/* Le formulaire de recherche possède une disposition plus compacte. */
+body form[method="get" i] {
+    display: grid;
+    max-width: 920px;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+    gap: 12px 16px;
+}
+
+body form[method="get" i] > label {
+    grid-column: 1 / -1;
+    margin: 0;
+}
+
+body form[method="get" i] > button {
+    margin: 0;
+}
+
+/* 5. Messages, confirmations et listes vides */
+body > p,
+body .container > p,
+body .bloc > p,
+body .success,
+body .error {
+    max-width: var(--largeur-formulaire);
+    margin: 20px auto 26px;
+    padding: 15px 19px;
+    border: 1px solid var(--ligne);
+    border-left: 3px solid var(--cuivre);
+    border-radius: 3px;
+    background: var(--surface);
+    color: var(--texte-secondaire);
+    font-size: 0.93rem;
+    overflow-wrap: anywhere;
+}
+
+body .success {
+    border-color: #53714f;
+    background: #233524;
+    color: var(--succes);
+}
+
+body .error {
+    border-color: #a36a5e;
+    background: #382723;
+    color: var(--erreur);
+}
+
+/* 6. Tableaux : fonctionne avec ou sans thead et avec border="1" */
+body table {
+    width: 100%;
+    max-width: 100%;
+    margin-top: 0;
+    margin-bottom: 32px;
+    border: 1px solid var(--ligne);
+    border-spacing: 0;
+    border-collapse: separate;
+    border-radius: var(--rayon);
+    background: var(--surface);
+    table-layout: fixed;
+    color: var(--texte-secondaire);
+    font-size: 0.9rem;
+    line-height: 1.55;
+    text-align: left;
+}
+
+body th,
+body td {
+    padding: 17px 20px;
+    border: 0;
+    border-bottom: 1px solid var(--ligne);
+    vertical-align: top;
+    overflow-wrap: anywhere;
+}
+
+body th {
+    background: #303125;
+    color: var(--cuivre-clair);
+    font-size: 0.69rem;
+    font-weight: 600;
+    line-height: 1.6;
+    letter-spacing: 0.1em;
+    text-align: left;
+    text-transform: uppercase;
+}
+
+body td:first-child {
+    color: var(--texte);
+    font-weight: 600;
+}
+
+body tr:nth-child(even) td {
+    background: rgb(255 255 255 / 2%);
+}
+
+body tr:hover td {
+    background: rgb(204 166 107 / 7%);
+}
+
+body tbody:last-child > tr:last-child > td {
+    border-bottom: 0;
+}
+
+/* 7. Résultats de recherche et cartes de dégustation */
+body .accord,
+body .carte {
+    min-width: 0;
+    margin-top: 20px;
+    padding: clamp(22px, 3vw, 32px);
+    border: 1px solid var(--ligne);
+    border-left: 3px solid var(--cuivre);
+    border-radius: var(--rayon);
+    background: var(--surface);
+    color: var(--texte-secondaire);
+}
+
+body .accord {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 32px;
+}
+
+body .accord h3,
+body .carte h3 {
+    margin: 0 0 7px;
+    color: var(--cuivre-clair);
+}
+
+body .accord > h3,
+body .accord > p:nth-last-of-type(2),
+body .accord > .description {
+    grid-column: 1 / -1;
+}
+
+body .accord p {
+    margin: 0;
+    font-size: 0.94rem;
+}
+
+body .accord .description {
+    margin-top: 8px;
+    padding-top: 18px;
+    border-top: 1px solid var(--ligne);
+}
+
+body .boissons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+    gap: 20px;
+}
+
+body .boissons .carte {
+    margin-top: 0;
+}
+
+body .note {
+    color: var(--cuivre-clair);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+/* 8. Classes déjà présentes dans l'ancienne feuille de style */
+body .logo {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+body #titre {
+    width: 100%;
+    text-align: center;
+}
+
+body .compte {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+body .compte a {
+    min-height: 44px;
+    margin: 0;
+    padding: 10px 16px;
+    border-radius: 3px;
+    font-size: 0.84rem;
+    text-decoration: none;
+}
+
+body .bouton-connexion {
+    border: 1px solid var(--cuivre);
+    color: var(--cuivre-clair);
+}
+
+body .bouton-connexion:hover {
+    background: var(--surface-haute);
+    color: var(--texte);
+}
+
+body .intro {
+    max-width: var(--largeur);
+    margin: 36px auto;
+    padding: clamp(28px, 5vw, 60px);
+    border: 1px solid var(--ligne);
+    border-radius: var(--rayon);
+    background: var(--surface);
+    text-align: center;
+}
+
+body .intro h2 {
+    justify-content: center;
+    margin-top: 0;
+}
+
+body .intro h2::after {
+    display: none;
+}
+
+body footer {
+    margin: 54px calc(-1 * var(--gouttiere)) -64px;
+    padding: 24px var(--gouttiere);
+    border-top: 1px solid var(--ligne);
+    background: #131813;
+    color: var(--texte-secondaire);
+    font-size: 0.85rem;
+    text-align: center;
+}
+
+/* 9. Tablette et mobile (avec la meta viewport dans le <head>) */
+@media (max-width: 900px) {
+    body .menu {
+        padding-top: 14px;
+        padding-bottom: 14px;
+        gap: 3px;
+    }
+
+    body .menu a {
+        padding: 10px 12px;
+        font-size: 0.78rem;
+    }
+
+    body th,
+    body td {
+        padding: 14px;
+    }
+}
+
+@media (max-width: 640px) {
+    body .menu {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 4px 6px;
+    }
+
+    body .menu a {
+        width: 100%;
+        padding: 10px 7px;
+        font-size: 0.76rem;
+    }
+
+    body h1 {
+        margin-top: 36px;
+        margin-bottom: 28px;
+    }
+
+    body h1::before {
+        margin-bottom: 18px;
+    }
+
+    body h2 {
+        gap: 12px;
+        margin-top: 36px;
+    }
+
+    body form {
+        padding: 24px 20px;
+    }
+
+    body form[method="get" i] {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 14px;
+    }
+
+    body form button,
+    body form input[type="submit"] {
+        width: 100%;
+    }
+
+    body .accord {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    /* Défilement du tableau seul, sans élargir toute la page. */
+    body table {
+        display: block;
+        overflow-x: auto;
+        overscroll-behavior-x: contain;
+        table-layout: auto;
+        scrollbar-width: thin;
+        scrollbar-color: var(--cuivre) var(--surface);
+    }
+
+    body th,
+    body td {
+        min-width: 148px;
+        max-width: 300px;
+        padding: 14px 16px;
+    }
+}
+
+/* 10. Accessibilité et impression */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+        animation: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+@media (forced-colors: active) {
+    body select {
+        appearance: auto;
+        background-image: none;
+    }
+
+    body button,
+    body input[type="submit"] {
+        border: 1px solid ButtonText;
+    }
+}
+
+@media print {
+    :root {
+        color-scheme: light;
+        --texte: #161616;
+        --texte-secondaire: #333;
+        --texte-discret: #444;
+        --cuivre-clair: #61451e;
+        --surface: #fff;
+        --ligne: #bbb;
+    }
+
+    html,
+    html body {
+        min-height: 0;
+        padding: 0;
+        background: #fff;
+        color: #161616;
+    }
+
+    body .menu,
+    body header,
+    body form,
+    body footer {
+        display: none;
+    }
+
+    body h1 {
+        margin-top: 0;
+        font-size: 28pt;
+    }
+
+    body h2 {
+        font-size: 18pt;
+    }
+
+    body .accord,
+    body .carte,
+    body tr {
+        break-inside: avoid;
+        box-shadow: none;
+    }
+
+    body table {
+        display: table;
+        table-layout: fixed;
+        overflow: visible;
+        font-size: 9pt;
+    }
+
+    body th,
+    body td {
+        min-width: 0;
+        padding: 8px;
+        background: #fff;
+    }
+
+    body .success,
+    body .error {
+        background: #fff;
+        color: #161616;
+    }
+}
