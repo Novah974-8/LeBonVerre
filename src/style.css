@@ -1,13 +1,5 @@
 @charset "UTF-8";
 
-/*
- * THÈME SPIRITUEUX — feuille de style unique
- * Charbon, chêne, cuivre et ivoire. Aucune police ni image externe.
- * Compatible avec les pages PHP fournies, avec ou sans .container.
- * Les sélecteurs préfixés par body neutralisent aussi les anciens styles
- * intégrés. Les copies PHP livrées dans l'archive en sont débarrassées.
- */
-
 /* 1. Palette et fondations */
 :root {
     color-scheme: dark;
