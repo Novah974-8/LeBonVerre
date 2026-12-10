@@ -57,8 +57,8 @@ Le site est hébergé sur Alwaysdata.
 
 ## Auteurs
 
-TECHER Noah - TECN05120500
-DAMAGEUX Lucas - DAML25070400
+- TECHER Noah - TECN05120500
+- DAMAGEUX Lucas - DAML25070400
 
 ---
 
