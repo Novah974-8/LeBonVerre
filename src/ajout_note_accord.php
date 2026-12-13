@@ -114,7 +114,7 @@ function e($valeur) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Noter un accord</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=3">
 
 </head>
 
@@ -188,21 +188,21 @@ function e($valeur) {
 
         <table>
             <thead>
-                <tr>
-                    <th>Plat</th>
-                    <th>Boisson</th>
-                    <th>Note</th>
-                    <th>Commentaire</th>
+                <tr class="entetes">
+                    <th scope="col">Plat</th>
+                    <th scope="col">Boisson</th>
+                    <th scope="col">Note</th>
+                    <th scope="col">Commentaire</th>
                 </tr>
             </thead>
 
             <tbody>
                 <?php foreach ($notes as $note): ?>
                     <tr>
-                        <td><?= e($note["nom_plat"]) ?></td>
-                        <td><?= e($note["nom_boisson"]) ?></td>
-                        <td><?= e($note["note"]) ?>/5</td>
-                        <td><?= e($note["commentaire"]) ?></td>
+                        <td data-label="Plat"><?= e($note["nom_plat"]) ?></td>
+                        <td data-label="Boisson"><?= e($note["nom_boisson"]) ?></td>
+                        <td data-label="Note"><?= e($note["note"]) ?>/5</td>
+                        <td data-label="Commentaire"><?= e($note["commentaire"]) ?></td>
                     </tr>
                 <?php endforeach; ?>
             </tbody>
