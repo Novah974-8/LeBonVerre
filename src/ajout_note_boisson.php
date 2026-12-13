@@ -81,7 +81,7 @@ $notes = $stmt->fetchAll(PDO::FETCH_ASSOC);
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Noter une boisson</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=3">
 </head>
 
 <body>
@@ -162,25 +162,25 @@ $notes = $stmt->fetchAll(PDO::FETCH_ASSOC);
 
         <table border="1" cellpadding="8">
 
-            <tr>
-                <th>Boisson</th>
-                <th>Note</th>
-                <th>Commentaire</th>
+            <tr class="entetes">
+                <th scope="col">Boisson</th>
+                <th scope="col">Note</th>
+                <th scope="col">Commentaire</th>
             </tr>
 
             <?php foreach ($notes as $ligne): ?>
 
                 <tr>
 
-                    <td>
+                    <td data-label="Boisson">
                         <?= htmlspecialchars($ligne["nom_boisson"]) ?>
                     </td>
 
-                    <td>
+                    <td data-label="Note">
                         <?= htmlspecialchars($ligne["note"]) ?>/5
                     </td>
 
-                    <td>
+                    <td data-label="Commentaire">
                         <?= htmlspecialchars($ligne["commentaire"] ?? "") ?>
                     </td>
 
