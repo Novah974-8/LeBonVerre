@@ -156,10 +156,10 @@ $accords = $stmt->fetchAll(PDO::FETCH_ASSOC);
 
         <table border="1" cellpadding="8">
 
-            <tr>
-                <th>Plat</th>
-                <th>Boisson</th>
-                <th>Description</th>
+            <tr class="entetes">
+                <th scope="col">Plat</th>
+                <th scope="col">Boisson</th>
+                <th scope="col">Description</th>
             </tr>
 
             <?php foreach ($accords as $accord): ?>
