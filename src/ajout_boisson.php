@@ -67,7 +67,7 @@ $boissons = $stmt->fetchAll(PDO::FETCH_ASSOC);
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ajouter une boisson</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=3">
 </head>
 
 <body>
@@ -119,7 +119,7 @@ $boissons = $stmt->fetchAll(PDO::FETCH_ASSOC);
         <br><br>
 
         <label for="degre_alcool">Degré d'alcool (%) :</label>
-        <input type="number"
+        <input type="number" inputmode="decimal"
                name="degre_alcool"
                id="degre_alcool"
                min="0"
