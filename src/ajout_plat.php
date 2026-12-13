@@ -53,7 +53,7 @@ $plats = $stmt->fetchAll(PDO::FETCH_ASSOC);
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ajouter un plat</title>
-    <link rel="stylesheet" href="style.css?v=2">
+    <link rel="stylesheet" href="style.css?v=3">
 </head>
 
 <body>
@@ -118,25 +118,25 @@ $plats = $stmt->fetchAll(PDO::FETCH_ASSOC);
 
         <table border="1" cellpadding="8">
 
-            <tr>
-                <th>Nom</th>
-                <th>Type de cuisine</th>
-                <th>Description</th>
+            <tr class="entetes">
+                <th scope="col">Nom</th>
+                <th scope="col">Type de cuisine</th>
+                <th scope="col">Description</th>
             </tr>
 
             <?php foreach ($plats as $plat): ?>
 
                 <tr>
 
-                    <td>
+                    <td data-label="Nom">
                         <?= htmlspecialchars($plat["nom"]) ?>
                     </td>
 
-                    <td>
+                    <td data-label="Type de cuisine">
                         <?= htmlspecialchars($plat["type_cuisine"] ?? "") ?>
                     </td>
 
-                    <td>
+                    <td data-label="Description">
                         <?= htmlspecialchars($plat["description_plat"] ?? "") ?>
                     </td>
 
