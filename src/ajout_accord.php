@@ -166,15 +166,15 @@ $accords = $stmt->fetchAll(PDO::FETCH_ASSOC);
 
                 <tr>
 
-                    <td>
+                    <td data-label="Plat">
                         <?= htmlspecialchars($accord["nom_plat"]) ?>
                     </td>
 
-                    <td>
+                    <td data-label="Boisson">
                         <?= htmlspecialchars($accord["nom_boisson"]) ?>
                     </td>
 
-                    <td>
+                    <td data-label="Description">
                         <?= htmlspecialchars(
                             $accord["description_accord"] ?? ""
                         ) ?>
