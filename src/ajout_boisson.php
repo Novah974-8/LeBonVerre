@@ -140,22 +140,22 @@ $boissons = $stmt->fetchAll(PDO::FETCH_ASSOC);
 
         <table border="1" cellpadding="8">
 
-            <tr>
-                <th>Nom</th>
-                <th>Région</th>
-                <th>Pays</th>
-                <th>Type</th>
-                <th>Degré d'alcool</th>
+            <tr class="entetes">
+                <th scope="col">Nom</th>
+                <th scope="col">Région</th>
+                <th scope="col">Pays</th>
+                <th scope="col">Type</th>
+                <th scope="col">Degré d'alcool</th>
             </tr>
 
             <?php foreach ($boissons as $boisson): ?>
 
                 <tr>
-                    <td><?= htmlspecialchars($boisson["nom"]) ?></td>
-                    <td><?= htmlspecialchars($boisson["region"] ?? "") ?></td>
-                    <td><?= htmlspecialchars($boisson["pays"] ?? "") ?></td>
-                    <td><?= htmlspecialchars($boisson["type_boisson"]) ?></td>
-                    <td><?= htmlspecialchars($boisson["degre_alcool"] ?? "") ?></td>
+                    <td data-label="Nom"><?= htmlspecialchars($boisson["nom"]) ?></td>
+                    <td data-label="Région"><?= htmlspecialchars($boisson["region"] ?? "") ?></td>
+                    <td data-label="Pays"><?= htmlspecialchars($boisson["pays"] ?? "") ?></td>
+                    <td data-label="Type"><?= htmlspecialchars($boisson["type_boisson"]) ?></td>
+                    <td data-label="Degré d'alcool"><?= htmlspecialchars($boisson["degre_alcool"] ?? "") ?></td>
                 </tr>
 
             <?php endforeach; ?>
